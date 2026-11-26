@@ -42210,3 +42210,1929 @@ pyodbc.OperationalError: ('08S01', '[08S01] [Microsoft][ODBC Driver 18 for SQL S
 2026-11-26 16:41:17,880 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
 2026-11-26 16:41:17,880 INFO SUCCESS  exit (10.80.100.12): OK — 9 event(s), 3 punch(es), inserted 0 new row(s).
 2026-11-26 16:41:17,881 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 16:43:35,222 INFO entry (10.80.100.11) searching 2026-11-26T16:35:01+05:30 → 2026-11-26T16:48:35+05:30
+2026-11-26 16:43:35,450 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 16:43:35,562 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 16:43:35,601 INFO exit (10.80.100.12) searching 2026-11-26T16:41:07+05:30 → 2026-11-26T16:48:35+05:30
+2026-11-26 16:43:35,698 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 16:43:35,846 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 16:43:35,862 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 16:43:35,863 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 16:43:35,863 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 16:44:18,542 INFO entry (10.80.100.11) searching 2026-11-26T16:35:01+05:30 → 2026-11-26T16:49:18+05:30
+2026-11-26 16:44:18,665 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 16:44:18,782 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 16:44:18,801 INFO exit (10.80.100.12) searching 2026-11-26T16:41:07+05:30 → 2026-11-26T16:49:18+05:30
+2026-11-26 16:44:18,905 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 16:44:19,057 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 16:44:19,075 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 16:44:19,076 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 16:44:19,076 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 16:45:12,092 INFO entry (10.80.100.11) searching 2026-11-26T16:35:01+05:30 → 2026-11-26T16:50:12+05:30
+2026-11-26 16:45:12,189 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 16:45:12,263 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 16:45:12,280 INFO exit (10.80.100.12) searching 2026-11-26T16:41:07+05:30 → 2026-11-26T16:50:12+05:30
+2026-11-26 16:45:12,368 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 16:45:12,465 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 16:45:12,482 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 16:45:12,482 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 16:45:12,483 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 16:46:13,202 INFO entry (10.80.100.11) searching 2026-11-26T16:35:01+05:30 → 2026-11-26T16:51:13+05:30
+2026-11-26 16:46:13,284 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 16:46:13,424 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 16:46:13,441 INFO exit (10.80.100.12) searching 2026-11-26T16:41:07+05:30 → 2026-11-26T16:51:13+05:30
+2026-11-26 16:46:13,574 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 16:46:13,667 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 16:46:13,684 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 16:46:13,684 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 16:46:13,685 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 16:47:11,994 INFO entry (10.80.100.11) searching 2026-11-26T16:35:01+05:30 → 2026-11-26T16:52:11+05:30
+2026-11-26 16:47:12,099 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 16:47:12,186 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 16:47:12,205 INFO exit (10.80.100.12) searching 2026-11-26T16:41:07+05:30 → 2026-11-26T16:52:12+05:30
+2026-11-26 16:47:12,335 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 16:47:12,435 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 16:47:12,452 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 16:47:12,452 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 16:47:12,452 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 16:48:16,824 INFO entry (10.80.100.11) searching 2026-11-26T16:35:01+05:30 → 2026-11-26T16:53:16+05:30
+2026-11-26 16:48:16,945 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 16:48:17,066 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 16:48:17,087 INFO exit (10.80.100.12) searching 2026-11-26T16:41:07+05:30 → 2026-11-26T16:53:17+05:30
+2026-11-26 16:48:17,175 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 16:48:17,307 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 16:48:17,324 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 16:48:17,325 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 16:48:17,325 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 16:49:11,821 INFO entry (10.80.100.11) searching 2026-11-26T16:35:01+05:30 → 2026-11-26T16:54:11+05:30
+2026-11-26 16:49:11,933 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 16:49:12,047 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 16:49:12,065 INFO exit (10.80.100.12) searching 2026-11-26T16:41:07+05:30 → 2026-11-26T16:54:12+05:30
+2026-11-26 16:49:12,180 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 16:49:12,319 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 16:49:12,337 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 16:49:12,337 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 16:49:12,337 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 16:50:13,301 INFO entry (10.80.100.11) searching 2026-11-26T16:35:01+05:30 → 2026-11-26T16:55:13+05:30
+2026-11-26 16:50:13,467 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 16:50:13,591 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 16:50:13,612 INFO exit (10.80.100.12) searching 2026-11-26T16:47:46+05:30 → 2026-11-26T16:55:13+05:30
+2026-11-26 16:50:13,712 INFO 10.80.100.12: 3 device events, 1 punches after filter
+2026-11-26 16:50:13,804 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 16:50:13,821 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 16:50:13,822 INFO SUCCESS  exit (10.80.100.12): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 16:50:13,822 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 16:51:09,723 INFO entry (10.80.100.11) searching 2026-11-26T16:35:01+05:30 → 2026-11-26T16:56:09+05:30
+2026-11-26 16:51:09,825 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 16:51:09,912 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 16:51:09,929 INFO exit (10.80.100.12) searching 2026-11-26T16:47:46+05:30 → 2026-11-26T16:56:09+05:30
+2026-11-26 16:51:10,057 INFO 10.80.100.12: 3 device events, 1 punches after filter
+2026-11-26 16:51:10,131 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 16:51:10,148 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 16:51:10,148 INFO SUCCESS  exit (10.80.100.12): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 16:51:10,148 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 16:52:08,802 INFO entry (10.80.100.11) searching 2026-11-26T16:35:01+05:30 → 2026-11-26T16:57:08+05:30
+2026-11-26 16:52:08,940 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 16:52:09,018 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 16:52:09,037 INFO exit (10.80.100.12) searching 2026-11-26T16:47:46+05:30 → 2026-11-26T16:57:09+05:30
+2026-11-26 16:52:09,150 INFO 10.80.100.12: 3 device events, 1 punches after filter
+2026-11-26 16:52:09,229 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 16:52:09,244 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 16:52:09,244 INFO SUCCESS  exit (10.80.100.12): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 16:52:09,244 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 16:53:22,863 INFO entry (10.80.100.11) searching 2026-11-26T16:35:01+05:30 → 2026-11-26T16:58:22+05:30
+2026-11-26 16:53:22,974 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 16:53:23,092 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 16:53:23,112 INFO exit (10.80.100.12) searching 2026-11-26T16:50:38+05:30 → 2026-11-26T16:58:23+05:30
+2026-11-26 16:53:23,233 INFO 10.80.100.12: 3 device events, 1 punches after filter
+2026-11-26 16:53:23,357 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 16:53:23,373 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 16:53:23,373 INFO SUCCESS  exit (10.80.100.12): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 16:53:23,373 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 16:54:23,172 INFO entry (10.80.100.11) searching 2026-11-26T16:35:01+05:30 → 2026-11-26T16:59:23+05:30
+2026-11-26 16:54:23,260 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 16:54:23,381 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 16:54:23,402 INFO exit (10.80.100.12) searching 2026-11-26T16:50:38+05:30 → 2026-11-26T16:59:23+05:30
+2026-11-26 16:54:23,511 INFO 10.80.100.12: 3 device events, 1 punches after filter
+2026-11-26 16:54:23,630 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 16:54:23,651 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 16:54:23,651 INFO SUCCESS  exit (10.80.100.12): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 16:54:23,652 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 16:55:14,856 INFO entry (10.80.100.11) searching 2026-11-26T16:35:01+05:30 → 2026-11-26T17:00:14+05:30
+2026-11-26 16:55:15,019 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 16:55:15,132 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 16:55:15,151 INFO exit (10.80.100.12) searching 2026-11-26T16:50:38+05:30 → 2026-11-26T17:00:15+05:30
+2026-11-26 16:55:15,247 INFO 10.80.100.12: 3 device events, 1 punches after filter
+2026-11-26 16:55:15,370 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 16:55:15,401 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 16:55:15,402 INFO SUCCESS  exit (10.80.100.12): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 16:55:15,402 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 16:56:22,290 INFO entry (10.80.100.11) searching 2026-11-26T16:35:01+05:30 → 2026-11-26T17:01:22+05:30
+2026-11-26 16:56:22,384 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 16:56:22,504 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 16:56:22,523 INFO exit (10.80.100.12) searching 2026-11-26T16:50:38+05:30 → 2026-11-26T17:01:22+05:30
+2026-11-26 16:56:22,626 INFO 10.80.100.12: 3 device events, 1 punches after filter
+2026-11-26 16:56:22,734 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 16:56:22,752 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 16:56:22,752 INFO SUCCESS  exit (10.80.100.12): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 16:56:22,753 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 16:57:15,889 INFO entry (10.80.100.11) searching 2026-11-26T16:35:01+05:30 → 2026-11-26T17:02:15+05:30
+2026-11-26 16:57:15,994 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 16:57:16,105 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 16:57:16,126 INFO exit (10.80.100.12) searching 2026-11-26T16:50:38+05:30 → 2026-11-26T17:02:16+05:30
+2026-11-26 16:57:16,209 INFO 10.80.100.12: 3 device events, 1 punches after filter
+2026-11-26 16:57:16,307 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 16:57:16,325 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 16:57:16,325 INFO SUCCESS  exit (10.80.100.12): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 16:57:16,325 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 16:58:12,666 INFO entry (10.80.100.11) searching 2026-11-26T16:35:01+05:30 → 2026-11-26T17:03:12+05:30
+2026-11-26 16:58:12,758 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 16:58:12,864 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 16:58:12,883 INFO exit (10.80.100.12) searching 2026-11-26T16:55:35+05:30 → 2026-11-26T17:03:12+05:30
+2026-11-26 16:58:12,970 INFO 10.80.100.12: 3 device events, 1 punches after filter
+2026-11-26 16:58:13,097 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 16:58:13,115 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 16:58:13,116 INFO SUCCESS  exit (10.80.100.12): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 16:58:13,116 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 16:59:12,095 INFO entry (10.80.100.11) searching 2026-11-26T16:35:01+05:30 → 2026-11-26T17:04:12+05:30
+2026-11-26 16:59:12,214 INFO 10.80.100.11: 6 device events, 2 punches after filter
+2026-11-26 16:59:12,349 INFO 10.80.100.11: inserted 1 new row(s)
+2026-11-26 16:59:12,366 INFO exit (10.80.100.12) searching 2026-11-26T16:55:35+05:30 → 2026-11-26T17:04:12+05:30
+2026-11-26 16:59:12,471 INFO 10.80.100.12: 3 device events, 1 punches after filter
+2026-11-26 16:59:12,575 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 16:59:12,593 INFO SUCCESS  entry (10.80.100.11): OK — 6 event(s), 2 punch(es), inserted 1 new row(s).
+2026-11-26 16:59:12,593 INFO SUCCESS  exit (10.80.100.12): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 16:59:12,594 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:00:13,494 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:05:13+05:30
+2026-11-26 17:00:13,599 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:00:13,707 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:00:13,727 INFO exit (10.80.100.12) searching 2026-11-26T16:57:18+05:30 → 2026-11-26T17:05:13+05:30
+2026-11-26 17:00:13,850 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:00:13,999 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:00:14,017 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:00:14,017 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:00:14,017 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:01:10,008 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:06:09+05:30
+2026-11-26 17:01:10,099 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:01:10,177 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:01:10,203 INFO exit (10.80.100.12) searching 2026-11-26T16:57:18+05:30 → 2026-11-26T17:06:10+05:30
+2026-11-26 17:01:10,344 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:01:10,438 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:01:10,454 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:01:10,454 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:01:10,454 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:02:21,229 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:07:21+05:30
+2026-11-26 17:02:21,338 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:02:21,461 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:02:21,485 INFO exit (10.80.100.12) searching 2026-11-26T16:57:18+05:30 → 2026-11-26T17:07:21+05:30
+2026-11-26 17:02:21,588 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:02:21,741 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:02:21,759 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:02:21,759 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:02:21,760 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:03:15,119 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:08:15+05:30
+2026-11-26 17:03:15,229 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:03:15,347 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:03:15,367 INFO exit (10.80.100.12) searching 2026-11-26T16:57:18+05:30 → 2026-11-26T17:08:15+05:30
+2026-11-26 17:03:15,481 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:03:15,618 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:03:15,635 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:03:15,636 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:03:15,636 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:04:17,710 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:09:17+05:30
+2026-11-26 17:04:17,802 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:04:17,902 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:04:17,922 INFO exit (10.80.100.12) searching 2026-11-26T17:01:37+05:30 → 2026-11-26T17:09:17+05:30
+2026-11-26 17:04:18,009 INFO 10.80.100.12: 3 device events, 1 punches after filter
+2026-11-26 17:04:18,117 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:04:18,134 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:04:18,134 INFO SUCCESS  exit (10.80.100.12): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:04:18,134 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:05:15,359 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:10:15+05:30
+2026-11-26 17:05:15,509 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:05:15,621 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:05:15,639 INFO exit (10.80.100.12) searching 2026-11-26T17:01:37+05:30 → 2026-11-26T17:10:15+05:30
+2026-11-26 17:05:15,761 INFO 10.80.100.12: 3 device events, 1 punches after filter
+2026-11-26 17:05:15,833 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:05:15,850 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:05:15,850 INFO SUCCESS  exit (10.80.100.12): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:05:15,851 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:06:14,836 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:11:14+05:30
+2026-11-26 17:06:14,972 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:06:15,086 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:06:15,105 INFO exit (10.80.100.12) searching 2026-11-26T17:01:37+05:30 → 2026-11-26T17:11:15+05:30
+2026-11-26 17:06:15,202 INFO 10.80.100.12: 3 device events, 1 punches after filter
+2026-11-26 17:06:15,317 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:06:15,334 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:06:15,335 INFO SUCCESS  exit (10.80.100.12): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:06:15,335 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:07:14,569 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:12:14+05:30
+2026-11-26 17:07:14,687 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:07:14,796 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:07:14,812 INFO exit (10.80.100.12) searching 2026-11-26T17:01:37+05:30 → 2026-11-26T17:12:14+05:30
+2026-11-26 17:07:14,900 INFO 10.80.100.12: 3 device events, 1 punches after filter
+2026-11-26 17:07:14,993 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:07:15,010 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:07:15,011 INFO SUCCESS  exit (10.80.100.12): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:07:15,011 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:08:13,387 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:13:13+05:30
+2026-11-26 17:08:13,471 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:08:13,579 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:08:13,597 INFO exit (10.80.100.12) searching 2026-11-26T17:05:22+05:30 → 2026-11-26T17:13:13+05:30
+2026-11-26 17:08:13,702 INFO 10.80.100.12: 3 device events, 1 punches after filter
+2026-11-26 17:08:13,816 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:08:13,833 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:08:13,834 INFO SUCCESS  exit (10.80.100.12): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:08:13,834 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:09:12,978 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:14:12+05:30
+2026-11-26 17:09:13,085 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:09:13,204 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:09:13,225 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:14:13+05:30
+2026-11-26 17:09:13,321 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:09:13,472 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:09:13,488 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:09:13,489 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:09:13,489 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:10:22,829 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:15:22+05:30
+2026-11-26 17:10:22,957 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:10:23,075 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:10:23,095 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:15:23+05:30
+2026-11-26 17:10:23,196 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:10:23,345 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:10:23,362 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:10:23,362 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:10:23,363 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:11:20,989 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:16:20+05:30
+2026-11-26 17:11:21,100 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:11:21,218 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:11:21,236 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:16:21+05:30
+2026-11-26 17:11:21,323 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:11:21,486 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:11:21,505 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:11:21,505 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:11:21,505 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:12:16,151 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:17:16+05:30
+2026-11-26 17:12:16,266 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:12:16,376 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:12:16,395 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:17:16+05:30
+2026-11-26 17:12:16,496 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:12:16,642 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:12:16,660 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:12:16,660 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:12:16,661 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:13:46,197 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:18:46+05:30
+2026-11-26 17:13:46,314 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:13:46,442 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:13:46,461 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:18:46+05:30
+2026-11-26 17:13:46,554 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:13:46,694 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:13:46,712 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:13:46,712 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:13:46,712 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:14:15,178 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:19:15+05:30
+2026-11-26 17:14:15,313 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:14:15,428 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:14:15,447 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:19:15+05:30
+2026-11-26 17:14:15,558 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:14:15,697 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:14:15,715 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:14:15,715 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:14:15,715 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:15:16,628 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:20:16+05:30
+2026-11-26 17:15:16,732 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:15:16,853 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:15:16,872 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:20:16+05:30
+2026-11-26 17:15:16,961 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:15:17,104 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:15:17,123 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:15:17,123 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:15:17,123 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:16:18,078 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:21:18+05:30
+2026-11-26 17:16:18,178 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:16:18,296 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:16:18,318 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:21:18+05:30
+2026-11-26 17:16:18,450 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:16:18,575 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:16:18,592 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:16:18,592 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:16:18,592 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:17:21,947 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:22:21+05:30
+2026-11-26 17:17:22,073 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:17:22,198 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:17:22,218 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:22:22+05:30
+2026-11-26 17:17:22,317 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:17:22,450 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:17:22,469 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:17:22,470 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:17:22,470 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:18:12,544 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:23:12+05:30
+2026-11-26 17:18:12,657 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:18:12,771 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:18:12,789 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:23:12+05:30
+2026-11-26 17:18:12,924 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:18:13,064 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:18:13,082 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:18:13,082 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:18:13,082 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:19:14,482 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:24:14+05:30
+2026-11-26 17:19:14,604 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:19:14,735 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:19:14,754 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:24:14+05:30
+2026-11-26 17:19:14,890 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:19:15,037 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:19:15,054 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:19:15,055 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:19:15,055 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:20:13,588 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:25:13+05:30
+2026-11-26 17:20:13,681 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:20:13,818 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:20:13,837 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:25:13+05:30
+2026-11-26 17:20:13,996 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:20:14,132 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:20:14,150 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:20:14,151 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:20:14,151 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:21:13,547 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:26:13+05:30
+2026-11-26 17:21:13,655 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:21:13,770 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:21:13,788 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:26:13+05:30
+2026-11-26 17:21:13,928 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:21:14,073 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:21:14,090 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:21:14,091 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:21:14,091 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:22:23,135 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:27:23+05:30
+2026-11-26 17:22:23,334 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:22:23,491 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:22:23,532 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:27:23+05:30
+2026-11-26 17:22:23,674 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:22:23,930 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:22:23,960 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:22:23,961 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:22:23,961 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:23:15,421 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:28:15+05:30
+2026-11-26 17:23:15,522 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:23:15,654 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:23:15,672 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:28:15+05:30
+2026-11-26 17:23:15,766 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:23:15,912 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:23:15,935 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:23:15,935 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:23:15,936 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:24:22,846 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:29:22+05:30
+2026-11-26 17:24:22,974 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:24:23,106 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:24:23,125 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:29:23+05:30
+2026-11-26 17:24:23,244 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:24:23,381 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:24:23,406 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:24:23,407 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:24:23,407 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:25:13,487 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:30:13+05:30
+2026-11-26 17:25:13,624 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:25:13,741 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:25:13,758 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:30:13+05:30
+2026-11-26 17:25:13,906 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:25:14,049 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:25:14,067 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:25:14,068 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:25:14,068 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:26:13,960 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:31:13+05:30
+2026-11-26 17:26:14,052 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:26:14,175 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:26:14,195 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:31:14+05:30
+2026-11-26 17:26:14,285 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:26:14,435 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:26:14,458 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:26:14,459 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:26:14,459 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:27:14,044 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:32:14+05:30
+2026-11-26 17:27:14,136 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:27:14,264 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:27:14,288 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:32:14+05:30
+2026-11-26 17:27:14,400 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:27:14,541 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:27:14,557 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:27:14,558 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:27:14,558 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:28:13,271 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:33:13+05:30
+2026-11-26 17:28:13,390 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:28:13,511 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:28:13,532 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:33:13+05:30
+2026-11-26 17:28:13,621 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:28:13,752 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:28:13,769 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:28:13,770 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:28:13,770 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:29:22,283 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:34:22+05:30
+2026-11-26 17:29:22,389 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:29:22,509 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:29:22,529 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:34:22+05:30
+2026-11-26 17:29:22,630 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:29:22,766 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:29:22,784 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:29:22,784 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:29:22,784 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:30:11,206 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:35:11+05:30
+2026-11-26 17:30:11,345 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:30:11,445 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:30:11,460 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:35:11+05:30
+2026-11-26 17:30:11,562 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:30:11,657 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:30:11,672 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:30:11,672 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:30:11,672 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:31:22,241 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:36:22+05:30
+2026-11-26 17:31:22,336 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:31:22,451 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:31:22,469 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:36:22+05:30
+2026-11-26 17:31:22,598 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:31:22,736 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:31:22,752 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:31:22,753 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:31:22,753 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:32:16,869 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:37:16+05:30
+2026-11-26 17:32:16,975 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:32:17,098 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:32:17,118 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:37:17+05:30
+2026-11-26 17:32:17,218 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:32:17,357 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:32:17,374 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:32:17,374 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:32:17,374 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:33:11,795 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:38:11+05:30
+2026-11-26 17:33:11,934 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:33:12,023 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:33:12,044 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:38:12+05:30
+2026-11-26 17:33:12,158 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:33:12,279 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:33:12,295 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:33:12,296 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:33:12,296 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:34:12,822 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:39:12+05:30
+2026-11-26 17:34:12,924 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:34:13,030 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:34:13,047 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:39:13+05:30
+2026-11-26 17:34:13,159 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:34:13,290 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:34:13,308 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:34:13,308 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:34:13,308 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:35:15,116 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:40:15+05:30
+2026-11-26 17:35:15,233 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:35:15,349 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:35:15,371 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:40:15+05:30
+2026-11-26 17:35:15,473 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:35:15,633 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:35:15,651 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:35:15,652 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:35:15,652 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:36:18,879 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:41:18+05:30
+2026-11-26 17:36:19,006 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:36:19,142 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:36:19,162 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:41:19+05:30
+2026-11-26 17:36:19,279 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:36:19,439 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:36:19,457 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:36:19,458 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:36:19,458 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:37:15,810 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:42:15+05:30
+2026-11-26 17:37:15,907 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:37:16,021 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:37:16,042 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:42:16+05:30
+2026-11-26 17:37:16,139 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:37:16,293 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:37:16,316 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:37:16,317 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:37:16,317 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:38:14,696 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:43:14+05:30
+2026-11-26 17:38:14,811 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:38:14,895 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:38:14,912 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:43:14+05:30
+2026-11-26 17:38:15,018 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:38:15,120 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:38:15,139 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:38:15,139 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:38:15,139 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:39:20,924 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:44:20+05:30
+2026-11-26 17:39:21,027 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:39:21,138 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:39:21,156 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:44:21+05:30
+2026-11-26 17:39:21,253 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:39:21,392 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:39:21,408 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:39:21,409 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:39:21,409 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:40:14,797 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:45:14+05:30
+2026-11-26 17:40:14,900 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:40:14,996 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:40:15,022 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:45:15+05:30
+2026-11-26 17:40:15,129 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:40:15,289 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:40:15,306 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:40:15,307 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:40:15,307 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:41:19,676 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:46:19+05:30
+2026-11-26 17:41:19,780 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:41:19,903 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:41:19,922 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:46:19+05:30
+2026-11-26 17:41:20,058 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:41:20,200 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:41:20,217 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:41:20,218 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:41:20,218 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:42:17,758 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:47:17+05:30
+2026-11-26 17:42:17,858 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:42:17,997 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:42:18,018 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:47:18+05:30
+2026-11-26 17:42:18,116 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:42:18,273 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:42:18,291 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:42:18,291 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:42:18,292 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:43:15,676 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:48:15+05:30
+2026-11-26 17:43:15,784 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:43:15,903 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:43:15,926 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:48:15+05:30
+2026-11-26 17:43:16,046 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:43:16,192 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:43:16,210 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:43:16,211 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:43:16,211 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:44:13,668 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:49:13+05:30
+2026-11-26 17:44:13,762 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:44:13,875 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:44:13,895 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:49:13+05:30
+2026-11-26 17:44:13,992 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:44:14,137 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:44:14,157 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:44:14,158 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:44:14,158 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:45:23,145 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:50:23+05:30
+2026-11-26 17:45:23,295 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:45:23,427 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:45:23,445 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:50:23+05:30
+2026-11-26 17:45:23,574 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:45:23,680 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:45:23,696 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:45:23,696 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:45:23,697 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:46:12,290 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:51:12+05:30
+2026-11-26 17:46:12,419 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:46:12,542 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:46:12,560 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:51:12+05:30
+2026-11-26 17:46:12,674 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:46:12,773 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:46:12,806 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:46:12,807 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:46:12,807 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:47:17,150 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:52:17+05:30
+2026-11-26 17:47:17,246 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:47:17,373 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:47:17,394 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:52:17+05:30
+2026-11-26 17:47:17,542 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:47:17,698 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:47:17,715 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:47:17,716 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:47:17,716 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:48:16,245 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:53:16+05:30
+2026-11-26 17:48:16,379 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:48:16,495 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:48:16,513 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:53:16+05:30
+2026-11-26 17:48:16,606 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:48:16,772 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:48:16,790 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:48:16,790 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:48:16,791 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:49:12,976 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:54:12+05:30
+2026-11-26 17:49:13,078 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:49:13,211 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:49:13,232 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:54:13+05:30
+2026-11-26 17:49:13,357 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:49:13,458 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:49:13,475 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:49:13,476 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:49:13,477 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:50:22,636 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:55:22+05:30
+2026-11-26 17:50:22,732 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:50:22,855 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:50:22,876 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:55:22+05:30
+2026-11-26 17:50:23,007 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:50:23,177 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:50:23,195 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:50:23,196 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:50:23,196 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:51:12,866 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:56:12+05:30
+2026-11-26 17:51:13,017 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:51:13,152 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:51:13,173 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:56:13+05:30
+2026-11-26 17:51:13,283 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:51:13,389 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:51:13,405 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:51:13,406 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:51:13,406 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:52:12,445 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:57:12+05:30
+2026-11-26 17:52:12,568 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:52:12,655 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:52:12,671 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:57:12+05:30
+2026-11-26 17:52:12,883 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:52:13,000 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:52:13,018 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:52:13,019 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:52:13,019 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:53:21,214 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:58:21+05:30
+2026-11-26 17:53:21,333 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:53:21,474 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:53:21,504 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:58:21+05:30
+2026-11-26 17:53:21,599 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:53:21,773 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:53:21,790 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:53:21,791 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:53:21,791 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:54:10,038 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T17:59:10+05:30
+2026-11-26 17:54:10,151 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:54:10,227 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:54:10,244 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T17:59:10+05:30
+2026-11-26 17:54:10,384 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:54:10,482 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:54:10,497 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:54:10,497 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:54:10,497 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:55:14,377 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:00:14+05:30
+2026-11-26 17:55:14,477 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:55:14,609 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:55:14,624 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:00:14+05:30
+2026-11-26 17:55:14,769 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:55:14,955 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:55:14,980 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:55:14,980 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:55:14,981 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:56:21,599 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:01:21+05:30
+2026-11-26 17:56:21,711 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:56:21,875 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:56:21,891 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:01:21+05:30
+2026-11-26 17:56:22,010 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:56:22,151 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:56:22,171 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:56:22,171 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:56:22,171 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:57:10,389 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:02:10+05:30
+2026-11-26 17:57:10,506 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:57:10,587 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:57:10,605 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:02:10+05:30
+2026-11-26 17:57:10,717 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:57:10,855 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:57:10,881 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:57:10,881 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:57:10,881 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:58:18,676 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:03:18+05:30
+2026-11-26 17:58:18,768 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:58:18,891 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:58:18,918 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:03:18+05:30
+2026-11-26 17:58:19,001 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:58:19,145 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:58:19,162 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:58:19,162 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:58:19,162 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 17:59:22,122 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:04:22+05:30
+2026-11-26 17:59:22,246 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 17:59:22,389 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 17:59:22,407 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:04:22+05:30
+2026-11-26 17:59:22,496 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 17:59:22,651 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 17:59:22,680 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 17:59:22,680 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 17:59:22,681 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:00:10,519 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:05:10+05:30
+2026-11-26 18:00:10,622 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:00:10,702 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:00:10,718 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:05:10+05:30
+2026-11-26 18:00:10,845 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:00:10,959 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:00:10,974 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:00:10,975 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:00:10,975 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:01:10,517 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:06:10+05:30
+2026-11-26 18:01:10,640 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:01:10,715 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:01:10,731 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:06:10+05:30
+2026-11-26 18:01:10,840 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:01:10,944 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:01:10,965 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:01:10,965 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:01:10,966 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:02:09,787 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:07:09+05:30
+2026-11-26 18:02:09,877 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:02:09,961 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:02:09,978 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:07:09+05:30
+2026-11-26 18:02:10,078 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:02:10,175 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:02:10,191 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:02:10,191 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:02:10,191 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:03:21,323 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:08:21+05:30
+2026-11-26 18:03:21,430 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:03:21,570 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:03:21,601 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:08:21+05:30
+2026-11-26 18:03:21,714 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:03:21,895 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:03:21,909 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:03:21,910 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:03:21,910 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:04:22,374 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:09:22+05:30
+2026-11-26 18:04:22,464 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:04:22,593 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:04:22,610 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:09:22+05:30
+2026-11-26 18:04:22,735 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:04:22,878 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:04:22,895 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:04:22,895 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:04:22,895 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:05:20,936 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:10:20+05:30
+2026-11-26 18:05:21,028 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:05:21,148 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:05:21,166 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:10:21+05:30
+2026-11-26 18:05:21,269 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:05:21,405 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:05:21,422 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:05:21,422 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:05:21,423 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:06:10,224 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:11:10+05:30
+2026-11-26 18:06:10,321 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:06:10,422 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:06:10,439 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:11:10+05:30
+2026-11-26 18:06:10,528 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:06:10,622 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:06:10,644 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:06:10,644 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:06:10,644 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:07:21,353 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:12:21+05:30
+2026-11-26 18:07:21,480 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:07:21,594 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:07:21,612 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:12:21+05:30
+2026-11-26 18:07:21,751 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:07:21,883 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:07:21,900 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:07:21,901 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:07:21,901 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:08:22,674 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:13:22+05:30
+2026-11-26 18:08:22,782 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:08:22,905 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:08:22,924 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:13:22+05:30
+2026-11-26 18:08:23,032 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:08:23,168 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:08:23,194 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:08:23,195 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:08:23,195 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:09:11,147 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:14:11+05:30
+2026-11-26 18:09:11,246 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:09:11,341 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:09:11,358 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:14:11+05:30
+2026-11-26 18:09:11,472 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:09:11,566 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:09:11,581 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:09:11,582 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:09:11,582 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:10:21,699 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:15:21+05:30
+2026-11-26 18:10:21,810 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:10:21,928 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:10:21,947 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:15:21+05:30
+2026-11-26 18:10:22,073 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:10:22,223 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:10:22,242 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:10:22,242 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:10:22,242 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:11:10,402 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:16:10+05:30
+2026-11-26 18:11:10,527 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:11:10,603 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:11:10,620 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:16:10+05:30
+2026-11-26 18:11:10,722 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:11:10,821 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:11:10,837 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:11:10,837 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:11:10,837 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:12:09,366 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:17:09+05:30
+2026-11-26 18:12:09,480 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:12:09,579 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:12:09,596 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:17:09+05:30
+2026-11-26 18:12:09,767 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:12:09,887 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:12:09,902 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:12:09,902 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:12:09,903 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:13:09,845 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:18:09+05:30
+2026-11-26 18:13:09,948 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:13:10,038 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:13:10,056 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:18:10+05:30
+2026-11-26 18:13:10,144 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:13:10,255 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:13:10,274 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:13:10,274 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:13:10,274 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:14:21,712 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:19:21+05:30
+2026-11-26 18:14:21,836 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:14:21,958 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:14:21,976 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:19:21+05:30
+2026-11-26 18:14:22,082 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:14:22,230 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:14:22,247 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:14:22,247 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:14:22,248 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:15:22,199 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:20:22+05:30
+2026-11-26 18:15:22,312 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:15:22,418 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:15:22,435 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:20:22+05:30
+2026-11-26 18:15:22,522 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:15:22,648 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:15:22,668 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:15:22,669 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:15:22,669 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:16:12,498 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:21:12+05:30
+2026-11-26 18:16:12,615 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:16:12,688 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:16:12,706 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:21:12+05:30
+2026-11-26 18:16:12,833 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:16:12,969 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:16:12,985 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:16:12,986 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:16:12,986 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:17:21,485 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:22:21+05:30
+2026-11-26 18:17:21,605 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:17:21,719 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:17:21,737 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:22:21+05:30
+2026-11-26 18:17:21,839 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:17:21,976 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:17:21,996 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:17:21,996 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:17:21,997 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:18:22,275 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:23:22+05:30
+2026-11-26 18:18:22,401 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:18:22,532 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:18:22,548 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:23:22+05:30
+2026-11-26 18:18:22,664 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:18:22,812 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:18:22,838 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:18:22,839 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:18:22,839 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:19:13,329 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:24:13+05:30
+2026-11-26 18:19:13,428 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:19:13,562 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:19:13,580 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:24:13+05:30
+2026-11-26 18:19:13,682 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:19:13,831 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:19:13,847 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:19:13,847 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:19:13,847 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:20:16,100 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:25:16+05:30
+2026-11-26 18:20:16,183 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:20:16,331 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:20:16,348 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:25:16+05:30
+2026-11-26 18:20:16,459 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:20:16,606 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:20:16,633 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:20:16,633 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:20:16,633 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:21:18,101 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:26:18+05:30
+2026-11-26 18:21:18,228 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:21:18,367 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:21:18,393 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:26:18+05:30
+2026-11-26 18:21:18,505 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:21:18,660 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:21:18,678 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:21:18,678 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:21:18,678 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:22:10,323 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:27:10+05:30
+2026-11-26 18:22:10,422 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:22:10,508 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:22:10,523 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:27:10+05:30
+2026-11-26 18:22:10,612 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:22:10,772 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:22:10,787 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:22:10,787 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:22:10,787 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:23:15,079 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:28:15+05:30
+2026-11-26 18:23:15,179 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:23:15,300 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:23:15,329 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:28:15+05:30
+2026-11-26 18:23:15,454 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:23:15,629 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:23:15,654 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:23:15,654 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:23:15,654 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:24:11,349 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:29:11+05:30
+2026-11-26 18:24:11,443 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:24:11,515 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:24:11,533 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:29:11+05:30
+2026-11-26 18:24:11,633 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:24:11,723 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:24:11,747 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:24:11,748 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:24:11,748 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:25:12,306 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:30:12+05:30
+2026-11-26 18:25:12,434 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:25:12,553 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:25:12,570 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:30:12+05:30
+2026-11-26 18:25:12,687 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:25:12,827 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:25:12,846 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:25:12,847 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:25:12,847 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:26:20,698 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:31:20+05:30
+2026-11-26 18:26:20,839 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:26:20,955 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:26:20,971 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:31:20+05:30
+2026-11-26 18:26:21,073 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:26:21,203 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:26:21,220 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:26:21,220 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:26:21,220 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:27:21,347 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:32:21+05:30
+2026-11-26 18:27:21,458 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:27:21,609 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:27:21,625 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:32:21+05:30
+2026-11-26 18:27:21,818 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:27:21,950 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:27:21,972 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:27:21,972 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:27:21,972 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:28:09,473 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:33:09+05:30
+2026-11-26 18:28:09,589 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:28:09,696 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:28:09,713 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:33:09+05:30
+2026-11-26 18:28:09,812 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:28:09,913 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:28:09,928 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:28:09,928 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:28:09,928 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:29:11,587 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:34:11+05:30
+2026-11-26 18:29:11,681 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:29:11,808 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:29:11,826 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:34:11+05:30
+2026-11-26 18:29:11,913 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:29:12,053 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:29:12,068 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:29:12,069 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:29:12,069 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:30:12,790 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:35:12+05:30
+2026-11-26 18:30:12,890 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:30:13,000 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:30:13,019 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:35:13+05:30
+2026-11-26 18:30:13,113 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:30:13,242 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:30:13,261 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:30:13,261 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:30:13,261 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:31:10,582 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:36:10+05:30
+2026-11-26 18:31:10,670 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:31:10,751 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:31:10,767 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:36:10+05:30
+2026-11-26 18:31:10,869 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:31:10,961 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:31:10,976 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:31:10,976 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:31:10,976 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:32:11,518 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:37:11+05:30
+2026-11-26 18:32:11,612 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:32:11,693 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:32:11,709 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:37:11+05:30
+2026-11-26 18:32:11,806 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:32:11,906 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:32:11,924 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:32:11,925 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:32:11,925 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:33:15,436 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:38:15+05:30
+2026-11-26 18:33:15,554 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:33:15,661 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:33:15,678 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:38:15+05:30
+2026-11-26 18:33:15,796 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:33:15,931 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:33:15,949 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:33:15,950 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:33:15,950 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:34:12,968 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:39:12+05:30
+2026-11-26 18:34:13,128 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:34:13,242 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:34:13,260 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:39:13+05:30
+2026-11-26 18:34:13,350 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:34:13,490 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:34:13,507 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:34:13,508 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:34:13,508 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:35:13,381 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:40:13+05:30
+2026-11-26 18:35:13,534 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:35:13,807 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:35:13,826 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:40:13+05:30
+2026-11-26 18:35:14,045 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:35:14,314 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:35:14,330 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:35:14,330 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:35:14,330 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:36:23,133 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:41:23+05:30
+2026-11-26 18:36:23,272 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:36:23,420 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:36:23,440 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:41:23+05:30
+2026-11-26 18:36:23,541 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:36:23,691 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:36:23,708 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:36:23,709 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:36:23,709 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:37:13,685 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:42:13+05:30
+2026-11-26 18:37:13,842 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:37:13,916 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:37:13,933 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:42:13+05:30
+2026-11-26 18:37:14,043 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:37:14,137 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:37:14,160 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:37:14,161 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:37:14,161 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:38:12,179 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:43:12+05:30
+2026-11-26 18:38:12,309 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:38:12,421 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:38:12,439 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:43:12+05:30
+2026-11-26 18:38:12,541 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:38:12,640 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:38:12,656 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:38:12,657 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:38:12,657 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:39:16,394 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:44:16+05:30
+2026-11-26 18:39:16,509 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:39:16,627 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:39:16,643 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:44:16+05:30
+2026-11-26 18:39:16,761 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:39:16,906 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:39:16,923 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:39:16,924 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:39:16,924 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:40:15,027 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:45:15+05:30
+2026-11-26 18:40:15,120 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:40:15,237 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:40:15,258 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:45:15+05:30
+2026-11-26 18:40:15,384 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:40:15,532 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:40:15,550 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:40:15,551 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:40:15,551 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:41:16,494 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:46:16+05:30
+2026-11-26 18:41:16,584 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:41:16,718 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:41:16,738 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:46:16+05:30
+2026-11-26 18:41:16,841 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:41:16,982 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:41:17,001 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:41:17,001 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:41:17,001 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:42:15,954 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:47:15+05:30
+2026-11-26 18:42:16,043 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:42:16,162 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:42:16,181 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:47:16+05:30
+2026-11-26 18:42:16,280 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:42:16,419 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:42:16,437 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:42:16,438 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:42:16,438 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:43:13,628 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:48:13+05:30
+2026-11-26 18:43:13,729 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:43:13,849 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:43:13,867 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:48:13+05:30
+2026-11-26 18:43:13,957 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:43:14,132 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:43:14,149 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:43:14,150 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:43:14,150 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:44:18,246 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:49:18+05:30
+2026-11-26 18:44:18,341 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:44:18,459 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:44:18,476 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:49:18+05:30
+2026-11-26 18:44:18,640 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:44:18,768 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:44:18,786 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:44:18,787 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:44:18,787 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:45:23,113 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:50:23+05:30
+2026-11-26 18:45:23,243 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:45:23,361 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:45:23,379 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:50:23+05:30
+2026-11-26 18:45:23,498 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:45:23,642 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:45:23,659 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:45:23,659 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:45:23,659 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:46:14,162 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:51:14+05:30
+2026-11-26 18:46:14,280 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:46:14,398 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:46:14,416 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:51:14+05:30
+2026-11-26 18:46:14,521 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:46:14,653 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:46:14,671 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:46:14,672 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:46:14,672 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:47:10,440 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:52:10+05:30
+2026-11-26 18:47:10,539 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:47:10,657 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:47:10,674 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:52:10+05:30
+2026-11-26 18:47:10,754 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:47:10,887 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:47:10,903 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:47:10,903 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:47:10,903 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:48:12,324 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:53:12+05:30
+2026-11-26 18:48:12,441 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:48:12,554 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:48:12,571 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:53:12+05:30
+2026-11-26 18:48:12,719 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:48:12,859 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:48:12,878 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:48:12,878 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:48:12,878 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:49:22,700 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:54:22+05:30
+2026-11-26 18:49:22,796 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:49:22,905 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:49:22,925 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:54:22+05:30
+2026-11-26 18:49:23,031 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:49:23,175 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:49:23,192 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:49:23,193 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:49:23,193 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:50:14,110 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:55:14+05:30
+2026-11-26 18:50:14,199 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:50:14,332 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:50:14,350 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:55:14+05:30
+2026-11-26 18:50:14,451 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:50:14,581 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:50:14,599 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:50:14,600 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:50:14,600 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:51:16,502 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:56:16+05:30
+2026-11-26 18:51:16,640 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:51:16,749 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:51:16,766 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:56:16+05:30
+2026-11-26 18:51:16,871 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:51:17,026 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:51:17,043 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:51:17,043 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:51:17,043 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:52:13,843 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:57:13+05:30
+2026-11-26 18:52:13,958 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:52:14,041 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:52:14,062 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:57:14+05:30
+2026-11-26 18:52:14,172 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:52:14,318 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:52:14,334 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:52:14,334 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:52:14,334 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:53:15,945 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:58:15+05:30
+2026-11-26 18:53:16,054 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:53:16,221 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:53:16,238 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:58:16+05:30
+2026-11-26 18:53:16,333 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:53:16,455 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:53:16,473 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:53:16,473 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:53:16,473 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:54:17,498 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T18:59:17+05:30
+2026-11-26 18:54:17,590 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:54:17,704 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:54:17,723 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T18:59:17+05:30
+2026-11-26 18:54:17,813 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:54:17,940 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:54:17,957 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:54:17,958 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:54:17,958 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:55:14,926 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:00:14+05:30
+2026-11-26 18:55:15,040 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:55:15,200 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:55:15,220 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:00:15+05:30
+2026-11-26 18:55:15,400 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:55:15,578 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:55:15,597 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:55:15,597 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:55:15,598 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:56:13,103 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:01:13+05:30
+2026-11-26 18:56:13,195 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:56:13,304 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:56:13,323 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:01:13+05:30
+2026-11-26 18:56:13,425 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:56:13,557 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:56:13,575 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:56:13,575 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:56:13,576 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:57:11,225 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:02:11+05:30
+2026-11-26 18:57:11,329 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:57:11,404 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:57:11,421 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:02:11+05:30
+2026-11-26 18:57:11,511 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:57:11,605 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:57:11,621 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:57:11,622 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:57:11,622 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:58:22,994 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:03:22+05:30
+2026-11-26 18:58:23,106 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:58:23,214 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:58:23,232 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:03:23+05:30
+2026-11-26 18:58:23,328 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:58:23,465 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:58:23,483 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:58:23,483 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:58:23,483 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 18:59:10,891 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:04:10+05:30
+2026-11-26 18:59:11,008 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 18:59:11,095 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 18:59:11,113 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:04:11+05:30
+2026-11-26 18:59:11,232 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 18:59:11,332 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 18:59:11,350 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 18:59:11,350 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 18:59:11,351 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:00:10,021 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:05:10+05:30
+2026-11-26 19:00:10,093 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:00:10,168 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:00:10,200 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:05:10+05:30
+2026-11-26 19:00:10,320 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:00:10,414 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:00:10,429 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:00:10,429 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:00:10,429 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:01:13,405 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:06:13+05:30
+2026-11-26 19:01:13,537 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:01:13,655 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:01:13,674 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:06:13+05:30
+2026-11-26 19:01:13,772 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:01:13,919 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:01:13,937 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:01:13,938 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:01:13,938 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:02:12,450 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:07:12+05:30
+2026-11-26 19:02:12,546 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:02:12,655 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:02:12,675 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:07:12+05:30
+2026-11-26 19:02:12,800 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:02:12,948 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:02:12,966 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:02:12,966 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:02:12,967 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:03:17,524 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:08:17+05:30
+2026-11-26 19:03:17,656 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:03:17,768 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:03:17,786 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:08:17+05:30
+2026-11-26 19:03:17,886 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:03:18,019 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:03:18,037 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:03:18,037 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:03:18,038 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:04:19,968 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:09:19+05:30
+2026-11-26 19:04:20,065 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:04:20,188 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:04:20,207 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:09:20+05:30
+2026-11-26 19:04:20,300 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:04:20,436 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:04:20,452 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:04:20,453 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:04:20,453 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:05:20,767 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:10:20+05:30
+2026-11-26 19:05:20,864 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:05:20,994 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:05:21,013 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:10:21+05:30
+2026-11-26 19:05:21,122 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:05:21,257 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:05:21,274 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:05:21,275 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:05:21,275 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:06:19,929 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:11:19+05:30
+2026-11-26 19:06:20,026 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:06:20,142 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:06:20,160 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:11:20+05:30
+2026-11-26 19:06:20,260 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:06:20,423 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:06:20,440 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:06:20,440 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:06:20,441 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:07:25,462 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:12:25+05:30
+2026-11-26 19:07:25,546 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:07:25,669 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:07:25,686 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:12:25+05:30
+2026-11-26 19:07:25,785 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:07:25,932 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:07:25,955 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:07:25,955 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:07:25,955 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:08:18,495 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:13:18+05:30
+2026-11-26 19:08:18,612 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:08:18,719 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:08:18,738 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:13:18+05:30
+2026-11-26 19:08:18,838 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:08:18,976 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:08:18,993 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:08:18,994 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:08:18,994 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:09:11,439 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:14:11+05:30
+2026-11-26 19:09:11,559 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:09:11,671 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:09:11,689 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:14:11+05:30
+2026-11-26 19:09:11,857 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:09:11,988 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:09:12,005 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:09:12,006 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:09:12,006 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:10:15,812 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:15:15+05:30
+2026-11-26 19:10:15,902 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:10:16,027 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:10:16,047 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:15:16+05:30
+2026-11-26 19:10:16,154 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:10:16,294 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:10:16,313 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:10:16,313 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:10:16,313 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:11:13,755 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:16:13+05:30
+2026-11-26 19:11:13,852 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:11:13,984 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:11:14,011 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:16:14+05:30
+2026-11-26 19:11:14,138 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:11:14,283 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:11:14,300 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:11:14,300 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:11:14,301 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:12:10,732 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:17:10+05:30
+2026-11-26 19:12:10,815 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:12:10,925 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:12:10,943 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:17:10+05:30
+2026-11-26 19:12:11,031 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:12:11,182 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:12:11,201 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:12:11,201 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:12:11,201 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:13:15,199 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:18:15+05:30
+2026-11-26 19:13:15,302 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:13:15,424 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:13:15,442 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:18:15+05:30
+2026-11-26 19:13:15,672 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:13:15,806 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:13:15,825 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:13:15,825 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:13:15,825 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:14:14,211 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:19:14+05:30
+2026-11-26 19:14:14,311 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:14:14,431 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:14:14,452 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:19:14+05:30
+2026-11-26 19:14:14,573 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:14:14,727 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:14:14,743 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:14:14,743 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:14:14,743 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:15:10,278 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:20:10+05:30
+2026-11-26 19:15:10,377 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:15:10,457 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:15:10,472 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:20:10+05:30
+2026-11-26 19:15:10,610 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:15:10,702 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:15:10,724 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:15:10,724 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:15:10,724 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:16:24,092 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:21:24+05:30
+2026-11-26 19:16:24,195 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:16:24,304 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:16:24,322 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:21:24+05:30
+2026-11-26 19:16:24,434 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:16:24,588 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:16:24,609 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:16:24,610 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:16:24,610 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:17:17,337 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:22:17+05:30
+2026-11-26 19:17:17,447 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:17:17,550 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:17:17,569 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:22:17+05:30
+2026-11-26 19:17:17,682 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:17:17,820 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:17:17,838 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:17:17,838 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:17:17,838 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:18:24,019 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:23:24+05:30
+2026-11-26 19:18:24,134 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:18:24,261 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:18:24,282 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:23:24+05:30
+2026-11-26 19:18:24,387 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:18:24,529 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:18:24,548 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:18:24,548 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:18:24,548 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:19:21,572 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:24:21+05:30
+2026-11-26 19:19:21,692 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:19:21,819 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:19:21,839 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:24:21+05:30
+2026-11-26 19:19:21,925 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:19:22,072 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:19:22,089 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:19:22,090 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:19:22,090 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:20:13,817 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:25:13+05:30
+2026-11-26 19:20:13,914 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:20:14,033 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:20:14,052 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:25:14+05:30
+2026-11-26 19:20:14,152 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:20:14,282 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:20:14,299 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:20:14,299 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:20:14,299 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:21:13,833 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:26:13+05:30
+2026-11-26 19:21:13,932 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:21:14,038 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:21:14,055 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:26:14+05:30
+2026-11-26 19:21:14,157 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:21:14,265 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:21:14,281 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:21:14,282 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:21:14,282 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:22:13,455 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:27:13+05:30
+2026-11-26 19:22:13,575 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:22:13,686 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:22:13,704 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:27:13+05:30
+2026-11-26 19:22:13,807 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:22:13,951 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:22:13,968 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:22:13,968 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:22:13,968 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:23:15,820 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:28:15+05:30
+2026-11-26 19:23:15,910 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:23:16,028 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:23:16,047 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:28:16+05:30
+2026-11-26 19:23:16,171 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:23:16,314 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:23:16,331 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:23:16,331 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:23:16,331 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:24:16,547 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:29:16+05:30
+2026-11-26 19:24:16,641 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:24:16,756 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:24:16,774 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:29:16+05:30
+2026-11-26 19:24:16,862 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:24:17,001 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:24:17,019 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:24:17,020 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:24:17,020 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:25:16,253 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:30:16+05:30
+2026-11-26 19:25:16,392 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:25:16,500 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:25:16,519 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:30:16+05:30
+2026-11-26 19:25:16,644 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:25:16,789 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:25:16,807 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:25:16,808 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:25:16,808 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:26:23,775 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:31:23+05:30
+2026-11-26 19:26:23,877 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:26:23,999 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:26:24,019 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:31:24+05:30
+2026-11-26 19:26:24,124 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:26:24,268 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:26:24,286 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:26:24,286 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:26:24,286 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:27:16,368 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:32:16+05:30
+2026-11-26 19:27:16,469 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:27:16,577 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:27:16,599 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:32:16+05:30
+2026-11-26 19:27:16,727 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:27:16,863 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:27:16,880 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:27:16,880 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:27:16,881 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:28:11,137 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:33:11+05:30
+2026-11-26 19:28:11,223 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:28:11,302 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:28:11,318 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:33:11+05:30
+2026-11-26 19:28:11,397 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:28:11,490 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:28:11,529 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:28:11,530 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:28:11,530 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:29:12,187 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:34:12+05:30
+2026-11-26 19:29:12,331 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:29:12,416 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:29:12,436 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:34:12+05:30
+2026-11-26 19:29:12,535 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:29:12,685 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:29:12,701 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:29:12,702 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:29:12,702 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:30:11,143 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:35:11+05:30
+2026-11-26 19:30:11,242 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:30:11,329 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:30:11,347 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:35:11+05:30
+2026-11-26 19:30:11,438 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:30:11,536 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:30:11,554 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:30:11,555 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:30:11,555 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:31:13,735 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:36:13+05:30
+2026-11-26 19:31:13,848 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:31:13,967 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:31:13,985 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:36:13+05:30
+2026-11-26 19:31:14,076 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:31:14,168 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:31:14,185 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:31:14,186 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:31:14,186 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:32:10,620 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:37:10+05:30
+2026-11-26 19:32:10,711 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:32:10,788 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:32:10,806 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:37:10+05:30
+2026-11-26 19:32:10,898 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:32:11,001 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:32:11,017 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:32:11,017 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:32:11,017 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:33:17,197 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:38:17+05:30
+2026-11-26 19:33:17,286 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:33:17,418 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:33:17,436 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:38:17+05:30
+2026-11-26 19:33:17,598 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:33:17,733 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:33:17,753 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:33:17,754 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:33:17,754 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:34:13,268 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:39:13+05:30
+2026-11-26 19:34:13,455 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:34:13,571 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:34:13,588 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:39:13+05:30
+2026-11-26 19:34:13,713 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:34:13,851 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:34:13,870 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:34:13,870 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:34:13,870 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:35:12,793 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:40:12+05:30
+2026-11-26 19:35:12,910 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:35:13,028 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:35:13,046 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:40:13+05:30
+2026-11-26 19:35:13,150 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:35:13,242 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:35:13,260 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:35:13,260 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:35:13,260 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:36:23,818 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:41:23+05:30
+2026-11-26 19:36:23,917 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:36:24,036 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:36:24,054 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:41:24+05:30
+2026-11-26 19:36:24,146 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:36:24,276 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:36:24,295 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:36:24,295 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:36:24,295 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:37:17,456 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:42:17+05:30
+2026-11-26 19:37:17,579 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:37:17,704 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:37:17,724 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:42:17+05:30
+2026-11-26 19:37:17,833 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:37:17,969 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:37:17,986 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:37:17,987 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:37:17,987 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:38:10,725 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:43:10+05:30
+2026-11-26 19:38:10,825 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:38:10,905 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:38:10,924 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:43:10+05:30
+2026-11-26 19:38:11,029 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:38:11,141 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:38:11,156 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:38:11,156 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:38:11,157 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:39:15,169 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:44:15+05:30
+2026-11-26 19:39:15,256 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:39:15,389 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:39:15,409 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:44:15+05:30
+2026-11-26 19:39:15,530 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:39:15,664 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:39:15,686 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:39:15,686 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:39:15,687 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:40:13,814 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:45:13+05:30
+2026-11-26 19:40:13,907 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:40:14,026 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:40:14,043 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:45:14+05:30
+2026-11-26 19:40:14,150 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:40:14,293 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:40:14,313 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:40:14,314 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:40:14,314 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:41:12,530 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:46:12+05:30
+2026-11-26 19:41:12,680 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:41:12,762 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:41:12,781 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:46:12+05:30
+2026-11-26 19:41:12,878 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:41:13,031 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:41:13,048 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:41:13,049 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:41:13,049 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:42:18,295 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:47:18+05:30
+2026-11-26 19:42:18,427 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:42:18,535 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:42:18,557 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:47:18+05:30
+2026-11-26 19:42:18,651 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:42:18,802 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:42:18,818 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:42:18,819 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:42:18,819 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:43:10,896 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:48:10+05:30
+2026-11-26 19:43:10,972 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:43:11,047 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:43:11,063 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:48:11+05:30
+2026-11-26 19:43:11,184 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:43:11,287 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:43:11,303 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:43:11,303 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:43:11,303 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:44:10,658 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:49:10+05:30
+2026-11-26 19:44:10,749 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:44:10,826 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:44:10,844 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:49:10+05:30
+2026-11-26 19:44:10,944 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:44:11,038 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:44:11,054 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:44:11,055 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:44:11,055 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:45:10,186 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:50:10+05:30
+2026-11-26 19:45:10,278 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:45:10,359 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:45:10,376 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:50:10+05:30
+2026-11-26 19:45:10,464 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:45:10,558 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:45:10,574 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:45:10,574 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:45:10,574 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:46:10,322 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:51:10+05:30
+2026-11-26 19:46:10,431 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:46:10,505 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:46:10,521 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:51:10+05:30
+2026-11-26 19:46:10,621 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:46:10,716 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:46:10,740 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:46:10,740 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:46:10,740 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:47:23,741 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:52:23+05:30
+2026-11-26 19:47:23,850 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:47:23,958 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:47:23,977 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:52:23+05:30
+2026-11-26 19:47:24,073 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:47:24,210 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:47:24,229 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:47:24,229 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:47:24,229 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:48:17,441 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:53:17+05:30
+2026-11-26 19:48:17,529 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:48:17,653 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:48:17,674 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:53:17+05:30
+2026-11-26 19:48:17,846 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:48:17,986 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:48:18,003 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:48:18,004 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:48:18,004 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:49:13,571 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:54:13+05:30
+2026-11-26 19:49:13,671 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:49:13,795 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:49:13,814 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:54:13+05:30
+2026-11-26 19:49:13,926 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:49:14,065 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:49:14,084 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:49:14,084 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:49:14,084 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:50:16,342 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:55:16+05:30
+2026-11-26 19:50:16,435 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:50:16,554 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:50:16,572 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:55:16+05:30
+2026-11-26 19:50:16,677 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:50:16,808 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:50:16,826 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:50:16,826 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:50:16,826 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:51:17,559 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:56:17+05:30
+2026-11-26 19:51:17,683 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:51:17,806 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:51:17,826 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:56:17+05:30
+2026-11-26 19:51:17,961 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:51:18,109 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:51:18,127 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:51:18,127 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:51:18,127 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:52:13,737 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:57:13+05:30
+2026-11-26 19:52:13,874 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:52:13,985 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:52:14,003 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:57:13+05:30
+2026-11-26 19:52:14,123 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:52:14,260 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:52:14,277 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:52:14,278 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:52:14,278 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:53:14,856 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:58:14+05:30
+2026-11-26 19:53:14,963 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:53:15,092 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:53:15,111 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:58:15+05:30
+2026-11-26 19:53:15,204 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:53:15,341 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:53:15,360 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:53:15,361 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:53:15,361 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:54:14,032 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T19:59:14+05:30
+2026-11-26 19:54:14,138 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:54:14,219 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:54:14,237 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T19:59:14+05:30
+2026-11-26 19:54:14,327 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:54:14,503 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:54:14,522 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:54:14,522 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:54:14,523 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:55:13,774 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T20:00:13+05:30
+2026-11-26 19:55:13,862 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:55:13,981 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:55:14,001 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T20:00:13+05:30
+2026-11-26 19:55:14,089 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:55:14,218 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:55:14,236 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:55:14,237 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:55:14,237 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:56:23,788 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T20:01:23+05:30
+2026-11-26 19:56:23,880 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:56:24,016 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:56:24,035 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T20:01:24+05:30
+2026-11-26 19:56:24,135 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:56:24,281 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:56:24,300 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:56:24,300 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:56:24,301 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:57:13,396 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T20:02:13+05:30
+2026-11-26 19:57:13,503 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:57:13,621 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:57:13,638 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T20:02:13+05:30
+2026-11-26 19:57:13,735 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:57:13,850 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:57:13,870 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:57:13,870 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:57:13,871 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:58:13,175 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T20:03:13+05:30
+2026-11-26 19:58:13,301 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:58:13,425 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:58:13,444 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T20:03:13+05:30
+2026-11-26 19:58:13,556 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:58:13,710 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:58:13,727 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:58:13,728 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:58:13,728 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 19:59:14,586 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T20:04:14+05:30
+2026-11-26 19:59:14,849 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 19:59:15,171 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 19:59:15,190 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T20:04:15+05:30
+2026-11-26 19:59:15,503 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 19:59:15,935 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 19:59:15,981 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 19:59:15,982 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 19:59:15,982 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 20:00:11,953 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T20:05:11+05:30
+2026-11-26 20:00:12,038 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 20:00:12,122 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 20:00:12,140 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T20:05:12+05:30
+2026-11-26 20:00:12,252 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 20:00:12,376 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 20:00:12,393 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 20:00:12,393 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 20:00:12,394 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 20:01:16,348 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T20:06:16+05:30
+2026-11-26 20:01:16,468 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 20:01:16,616 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 20:01:16,635 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T20:06:16+05:30
+2026-11-26 20:01:16,778 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 20:01:16,917 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 20:01:16,936 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 20:01:16,936 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 20:01:16,936 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 20:02:20,481 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T20:07:20+05:30
+2026-11-26 20:02:20,575 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 20:02:20,689 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 20:02:20,707 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T20:07:20+05:30
+2026-11-26 20:02:20,797 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 20:02:20,926 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 20:02:20,951 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 20:02:20,952 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 20:02:20,952 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 20:03:16,824 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T20:08:16+05:30
+2026-11-26 20:03:16,920 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 20:03:17,040 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 20:03:17,061 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T20:08:17+05:30
+2026-11-26 20:03:17,173 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 20:03:17,314 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 20:03:17,331 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 20:03:17,332 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 20:03:17,332 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 20:04:15,660 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T20:09:15+05:30
+2026-11-26 20:04:15,755 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 20:04:15,877 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 20:04:15,897 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T20:09:15+05:30
+2026-11-26 20:04:15,995 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 20:04:16,135 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 20:04:16,153 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 20:04:16,153 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 20:04:16,153 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 20:05:23,998 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T20:10:23+05:30
+2026-11-26 20:05:24,125 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 20:05:24,255 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 20:05:24,274 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T20:10:24+05:30
+2026-11-26 20:05:24,372 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 20:05:24,529 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 20:05:24,546 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 20:05:24,547 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 20:05:24,547 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 20:06:13,887 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T20:11:13+05:30
+2026-11-26 20:06:14,165 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 20:06:14,354 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 20:06:14,479 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T20:11:14+05:30
+2026-11-26 20:06:14,616 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 20:06:14,881 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 20:06:14,925 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 20:06:14,925 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 20:06:14,925 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 20:07:24,040 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T20:12:24+05:30
+2026-11-26 20:07:24,176 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 20:07:24,289 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 20:07:24,306 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T20:12:24+05:30
+2026-11-26 20:07:24,399 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 20:07:24,553 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 20:07:24,572 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 20:07:24,573 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 20:07:24,573 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 20:08:13,750 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T20:13:13+05:30
+2026-11-26 20:08:13,834 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 20:08:13,947 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 20:08:13,966 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T20:13:13+05:30
+2026-11-26 20:08:14,071 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 20:08:14,223 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 20:08:14,242 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 20:08:14,242 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 20:08:14,242 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 20:09:11,156 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T20:14:11+05:30
+2026-11-26 20:09:11,256 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 20:09:11,360 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 20:09:11,376 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T20:14:11+05:30
+2026-11-26 20:09:11,540 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 20:09:11,679 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 20:09:11,697 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 20:09:11,697 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 20:09:11,697 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 20:10:15,857 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T20:15:15+05:30
+2026-11-26 20:10:15,995 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 20:10:16,157 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 20:10:16,221 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T20:15:16+05:30
+2026-11-26 20:10:16,382 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 20:10:16,686 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 20:10:16,708 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 20:10:16,708 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 20:10:16,708 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 20:11:15,663 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T20:16:15+05:30
+2026-11-26 20:11:15,754 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 20:11:15,885 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 20:11:15,904 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T20:16:15+05:30
+2026-11-26 20:11:16,042 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 20:11:16,197 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 20:11:16,213 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 20:11:16,213 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 20:11:16,214 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 20:12:16,631 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T20:17:16+05:30
+2026-11-26 20:12:16,728 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 20:12:16,845 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 20:12:16,864 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T20:17:16+05:30
+2026-11-26 20:12:16,997 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 20:12:17,139 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 20:12:17,156 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 20:12:17,157 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 20:12:17,157 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 20:13:12,787 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T20:18:12+05:30
+2026-11-26 20:13:12,891 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 20:13:12,970 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 20:13:12,986 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T20:18:12+05:30
+2026-11-26 20:13:13,101 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 20:13:13,242 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 20:13:13,260 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 20:13:13,260 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 20:13:13,261 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 20:14:24,220 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T20:19:24+05:30
+2026-11-26 20:14:24,326 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 20:14:24,440 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 20:14:24,459 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T20:19:24+05:30
+2026-11-26 20:14:24,564 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 20:14:24,704 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 20:14:24,721 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 20:14:24,722 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 20:14:24,722 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 20:15:14,347 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T20:20:14+05:30
+2026-11-26 20:15:14,438 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 20:15:14,564 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 20:15:14,583 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T20:20:14+05:30
+2026-11-26 20:15:14,679 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 20:15:14,826 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 20:15:14,844 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 20:15:14,845 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 20:15:14,845 INFO Result: SUCCESS — all 2 device(s) OK.
+2026-11-26 20:16:15,205 INFO entry (10.80.100.11) searching 2026-11-26T16:56:38+05:30 → 2026-11-26T20:21:15+05:30
+2026-11-26 20:16:15,328 INFO 10.80.100.11: 3 device events, 1 punches after filter
+2026-11-26 20:16:15,456 INFO 10.80.100.11: inserted 0 new row(s)
+2026-11-26 20:16:15,475 INFO exit (10.80.100.12) searching 2026-11-26T17:06:34+05:30 → 2026-11-26T20:21:15+05:30
+2026-11-26 20:16:15,562 INFO 10.80.100.12: 6 device events, 2 punches after filter
+2026-11-26 20:16:15,703 INFO 10.80.100.12: inserted 0 new row(s)
+2026-11-26 20:16:15,720 INFO SUCCESS  entry (10.80.100.11): OK — 3 event(s), 1 punch(es), inserted 0 new row(s).
+2026-11-26 20:16:15,720 INFO SUCCESS  exit (10.80.100.12): OK — 6 event(s), 2 punch(es), inserted 0 new row(s).
+2026-11-26 20:16:15,721 INFO Result: SUCCESS — all 2 device(s) OK.
